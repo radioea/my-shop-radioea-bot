@@ -1,20 +1,21 @@
 {
-  "name": "radiopartsby-bot",
-  "version": "4.0.0",
-  "description": "Telegram-бот магазина радиодеталей: каталог, поиск, корзина, админка, оплата Stars/Crypto/TON (single-message UI)",
+  "name": "radinea-shop-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot with admin panel, orders, payments, delivery, promo codes and CRM integration",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js"
   },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
-    "telegraf": "^4.15.3",
-    "dotenv": "^16.3.1"
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "telegraf": "^4.15.3"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
-  },
-  "engines": {
-    "node": ">=16.0.0"
   }
 }
